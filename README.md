@@ -4,7 +4,7 @@
 
 计算机系统、数学与 AI 的自学路线和笔记
 
-[![部署状态](https://github.com/Tiga801/Tiga-CS-Math-Notes/actions/workflows/deploy.yml/badge.svg)](https://github.com/Tiga801/Tiga-CS-Math-Notes/actions/workflows/deploy.yml) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](#许可)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/Tiga801/Tiga-CS-Math-Notes/deploy.yml?branch=main&label=Deploy)](https://github.com/Tiga801/Tiga-CS-Math-Notes/actions/workflows/deploy.yml) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](#许可)
 
 [网站在线阅读](https://tiga801.github.io/Tiga-CS-Math-Notes/) · [学习路线](docs/roadmap.md) · [笔记首页](docs/index.md)
 
