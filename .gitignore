@@ -1,4 +1,4 @@
-# 本地工作区：学习计划、草稿、agent 计划（全局 ignore 之外再写一次，换机器克隆也生效）
+# 本地工作区
 .tiga/
 
 # Obsidian 本地状态：界面布局、最近打开的文件
@@ -15,3 +15,6 @@ docs/.vitepress/dist/
 # macOS
 .DS_Store
 ._*
+
+# Python 缓存
+__pycache__/
